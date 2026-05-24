@@ -1,0 +1,13 @@
+,0
+oil_ret→indpro_growth,0.7112271546577842
+oil_ret→inflation,0.02265403561310109
+oil_ret→ffr,0.0025667994242252056
+indpro_growth→oil_ret,0.27065632083672764
+indpro_growth→inflation,0.5915878301156823
+indpro_growth→ffr,0.5695439837356544
+inflation→oil_ret,0.25062108264592015
+inflation→indpro_growth,0.8366271080913885
+inflation→ffr,0.053550936918121544
+ffr→oil_ret,0.7255686777501202
+ffr→indpro_growth,0.6976432236389358
+ffr→inflation,0.45601957557246664

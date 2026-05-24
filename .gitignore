@@ -1,0 +1,19 @@
+# Python environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.env
+
+# Never commit raw data — too large and contains downloaded files
+data/raw/
+data/clean/
+
+# Logs are machine-specific
+output/logs/
+
+# PyCharm IDE files
+.idea/
+*.iml
+.DS_Store

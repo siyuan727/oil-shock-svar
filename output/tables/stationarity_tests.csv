@@ -1,0 +1,13 @@
+variable,test,statistic,p_value,lags,conclusion
+oil_ret,ADF,-9.3407,0.0,1,Stationary
+oil_ret,PP (ADF-approx),-6.6451,0.0,4,Stationary
+oil_ret,KPSS,0.0431,0.1,4,Stationary
+indpro_growth,ADF,-10.6945,0.0,0,Stationary
+indpro_growth,PP (ADF-approx),-4.8613,0.0,4,Stationary
+indpro_growth,KPSS,0.3577,0.0954,5,Stationary
+inflation,ADF,-3.6383,0.0051,4,Stationary
+inflation,PP (ADF-approx),-3.6383,0.0051,4,Stationary
+inflation,KPSS,0.2277,0.1,6,Stationary
+ffr,ADF,-2.3394,0.1596,1,Unit Root
+ffr,PP (ADF-approx),-2.4845,0.1193,4,Unit Root
+ffr,KPSS,1.1827,0.01,8,Unit Root
